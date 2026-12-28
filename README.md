@@ -25,3 +25,8 @@ HashCheck generates JSON manifests containing the SHA-256 hashes of files and di
 
 Work in progress.
 
+## Author
+
+Developed by **L4nder**
+
+[GitHub](https://github.com/Lander4K)
