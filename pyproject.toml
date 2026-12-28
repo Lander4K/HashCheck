@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashcheck"
+version = "0.1.0"
+description = "A simple file integrity checker using SHA-256"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

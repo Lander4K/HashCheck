@@ -1,0 +1,9 @@
+# Python
+.pytest_cache
+__pycache__/
+*.egg-info
+__init__.py
+cli.py
+
+# IDE
+.vscode
