@@ -23,6 +23,11 @@ def save_manifest(manifest, output_path):
     with open(output_path, 'w', encoding='utf-8') as file:
         json.dump(manifest, file, indent=4)
 
+def load_manifest(path):
+    with open(path, 'r', encoding='utf-8') as file:
+        manifest = json.load(file)
+
+    return manifest
 
 def verify_manifest(manifest, root_path):
     results = {
