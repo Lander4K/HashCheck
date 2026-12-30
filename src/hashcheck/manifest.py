@@ -1,5 +1,6 @@
 from pathlib import Path
 from hashcheck.hasher import calculate_hash
+import json
 
 def create_manifest(path):
     path = Path(path)
@@ -17,6 +18,10 @@ def create_manifest(path):
     else: 
         raise ValueError(f"La ruta {path} no es un archivo ni una carpeta.")
     return manifest
+
+def save_manifest(manifest, output_path):
+    with open(output_path, 'w', encoding='utf-8') as file:
+        json.dump(manifest, file, indent=4)
 
 
 def verify_manifest(manifest, root_path):
